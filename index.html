@@ -4,21 +4,50 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Country App</title>
+    <link rel="stylesheet" href="./src/output.css">
 </head>
 <body>
-    <nav>
-        <div>
+    <nav class="flex text-3xl p-3 pb-3">
+        <div class="justify-items-start">
             <span>Country Explorer</span>
         </div>
-        <div>
+        <div class=" ml-200 pl-50">
             <a href="index.html">Home</a>
             <a href=""></a>
         </div>
     </nav>
-    <main>
+    <main class="p-10">
         <div id="heading">
-            <h1>Explore Countries Around the World</h1>
+            <h1 class="text-7xl">Explore Countries <br>Around the <span class="text-blue-500">World</span></h1>
+        </div>
+        <div>
+            <p class="text-xl">Search for any country and discover its details, <br> or filter by region to explore more!</p>
+        </div>
+        <div>
+            <!-- image -->
         </div>
     </main>
+    <!-- searchbar and filter button -->
+    <div>
+        <!-- search-bar -->
+        <div class="p-5">
+            <input type="text" placeholder="🔎 Search for a country...[e.g, India, Uk]" class="w-full max-w-[400px] p-2 flex">
+        </div>
+        <!-- filter button -->
+        <div>
+            <select name="" id="">
+                <option value="all">All Regions</option>
+                <option value="all">Asia</option>
+                <option value="all">Europe</option>
+                <option value="all">Americans</option>
+            </select>
+        </div>
+        <div>
+            <button type="submit" class="cursor-pointer">Search</button>
+        </div>
+    </div>
+    
+    <div id="country-grid"></div>
+       
 </body>
 </html>
